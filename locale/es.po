@@ -21,3 +21,11 @@ msgstr "Porcentaje"
 msgctxt "view:account.asset:"
 msgid "%"
 msgstr "%"
+
+msgctxt "field:product.template,depreciation_percentatge:"
+msgid "Depreciation Percentatge"
+msgstr "Porcentaje de amortización"
+
+msgctxt "help:product.template,depreciation_percentatge:"
+msgid "% deprecation to calculate months"
+msgstr "% de amortización para calcular los meses"
