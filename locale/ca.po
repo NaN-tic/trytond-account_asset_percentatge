@@ -18,7 +18,14 @@ msgctxt "selection:account.asset,frequency:"
 msgid "Percentatge"
 msgstr "Percentatge"
 
-#, fuzzy
 msgctxt "view:account.asset:"
 msgid "%"
 msgstr "%"
+
+msgctxt "field:product.template,depreciation_percentatge:"
+msgid "Depreciation Percentatge"
+msgstr "Percentatge d'amortització"
+
+msgctxt "help:product.template,depreciation_percentatge:"
+msgid "% deprecation to calculate months"
+msgstr "% d'amortització per calcular els mesos"
